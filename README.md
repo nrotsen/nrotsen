@@ -8,4 +8,4 @@ Full Stack Developer from Argentina, focused on building B2B SaaS products end t
 - 🤖 I work AI-native, with a workflow built around LLMs
 - 📚 Deep into backend architecture, databases, and correctness-critical systems (transactions, idempotency, concurrency)
 
-📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/tu-perfil)
+📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/n%C3%A9stor-berlanga-6b1b66219/)
