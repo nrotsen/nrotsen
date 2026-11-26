@@ -1,6 +1,6 @@
 ### Hi, I'm Néstor 👋
 
-**Product engineer · full-stack.** I build products end to end — from the database to the checkout button.
+**Software engineer · full-stack · FDE** I build products end to end — from the database to the checkout button.
 
 🌐 **Portfolio → [portfolio-nestor-berlanga.vercel.app](https://portfolio-nestor-berlanga.vercel.app)**
 
